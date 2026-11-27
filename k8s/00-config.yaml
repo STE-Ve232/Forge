@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: forge-config
+data:
+  NODE_ENV: "production"
+  PORT: "4000"
+  WEB_ORIGIN: "https://forge.example.com"
+  AI_BASE_URL: "https://api.openai.com/v1"
+  AI_MODEL: "gpt-4o-mini"
+  DATABASE_HOST: "postgres"
+  DATABASE_NAME: "forge"
+  DATABASE_USER: "forge"
